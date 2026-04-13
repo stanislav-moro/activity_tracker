@@ -1,0 +1,69 @@
+# Виртуальная среда в корне проекта (временный фикс)
+Lib/
+Scripts/
+share/
+pyvenv.cfg
+Include/
+tcl/
+
+# === Python Artifacts ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+MANIFEST
+
+# === Virtual Environments ===
+venv/
+ENV/
+env/
+.venv/
+.env
+.env.local
+.env.*.local
+
+# === JetBrains / PyCharm ===
+.idea/
+*.iml
+*.iws
+*.ipr
+.run/
+
+# === Testing, Linting & Formatting ===
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+*.cover
+*.py,cover
+
+# === Jupyter & Notebooks ===
+.ipynb_checkpoints/
+*.ipynb
+
+# === OS & Editor Files ===
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# === Project Generated (Custom) ===
+# Папка с отчётами Excel, графиками и временными данными
+reports/
+
+# Логи и отладочные файлы
+*.log
+tmp/
+temp/
